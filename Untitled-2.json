@@ -1,0 +1,19 @@
+{
+  "name": "neo-math-terminal",
+  "version": "1.5.0",
+  "description": "Interfaccia avanzata per calcoli matematici e logici via CLI",
+  "type": "module",
+  "main": "engine.js",
+  "author": "YourName",
+  "license": "GPL-3.0",
+  "scripts": {
+    "launch": "node engine.js",
+    "debug": "node --inspect engine.js"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "boxen": "^7.1.1",
+    "prompt-sync": "^4.2.0",
+    "prompt-sync-history": "^1.0.1"
+  }
+}
